@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Eliminación de Datos - AutoMetro</title>
+    <style>
+        :root {
+            --primary: #1976D2;
+            --text-main: #212121;
+            --text-secondary: #5f6368;
+            --bg: #F8F9FA;
+            --card-bg: #FFFFFF;
+            --border: #E0E0E0;
+            --accent: #D32F2F;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #90CAF9;
+                --text-main: #E8EAED;
+                --text-secondary: #9AA0A6;
+                --bg: #121212;
+                --card-bg: #1E1E1E;
+                --border: #333333;
+                --accent: #EF5350;
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.65;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1565C0, #0D47A1);
+            color: #FFFFFF;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0 0 8px 0;
+            font-size: 2rem;
+            font-weight: 800;
+        }
+
+        .header p {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -20px auto 40px auto;
+            padding: 0 16px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 32px 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 6px;
+        }
+
+        .steps-box {
+            background-color: rgba(25, 118, 210, 0.05);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+
+        ol {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        p, ul {
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>AutoMetro</h1>
+        <p>Instrucciones de Eliminación y Borrado de Datos</p>
+    </header>
+
+    <main class="container">
+        <article class="card">
+            <p><strong>Desarrollador:</strong> Elvisongr</p>
+            <p><strong>Aplicación:</strong> AutoMetro (com.elvisongr)</p>
+
+            <h2>1. Almacenamiento 100% Local</h2>
+            <p>
+                AutoMetro no almacena la información de tus vehículos, odómetros, gastos ni recordatorios en servidores remotos. Toda la información reside de forma privada en la memoria local de tu dispositivo móvil.
+            </p>
+
+            <h2>2. Cómo eliminar tus datos paso a paso</h2>
+            <div class="steps-box">
+                <ol>
+                    <li>
+                        <strong>Borrado directo desde la aplicación (Inmediato):</strong>
+                        <br>Abre AutoMetro > ve a la pestaña <strong>Ajustes</strong> > desplázate hasta la sección de gestión de datos y pulsa <strong>"Restablecer base de datos"</strong>. Esto borrará al instante todos los vehículos, registros de mantenimiento, gastos y recordatorios.
+                    </li>
+                    <li>
+                        <strong>Eliminación de vehículos o registros específicos:</strong>
+                        <br>Puedes deslizar o pulsar el icono de papelera en cualquier registro, gasto o vehículo específico para eliminarlo de manera individual.
+                    </li>
+                    <li>
+                        <strong>Desinstalación de la App:</strong>
+                        <br>Al desinstalar AutoMetro desde el menú de Ajustes de tu dispositivo Android o borrar los datos de la app, toda la base de datos local SQLite se destruye de forma permanente e irrecuperable.
+                    </li>
+                </ol>
+            </div>
+
+            <h2>3. Tipos de datos que se eliminan</h2>
+            <ul>
+                <li>Datos del vehículo (Marca, modelo, año, placa, odómetro inicial y combustible).</li>
+                <li>Historial de mantenimientos, reparaciones y gastos asociados.</li>
+                <li>Alertas y recordatorios programados.</li>
+                <li>Preferencias locales (tema visual, idioma configurado).</li>
+            </ul>
+
+            <h2>4. Período de retención</h2>
+            <p>
+                <strong>0 días (Inmediato):</strong> Dado que no se transfieren datos a servidores externos, la eliminación es instantánea y no se conserva ninguna copia en servidores de respaldo de terceros.
+            </p>
+
+            <h2>5. Solicitud por Correo Electrónico</h2>
+            <p>
+                Si tienes alguna consulta sobre la eliminación de tus datos o requieres asistencia técnica, puedes escribir directamente a:
+                <br>
+                <a href="mailto:elvisongutierrez27@gmail.com">elvisongutierrez27@gmail.com</a>
+            </p>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 AutoMetro - Desarrollador: Elvisongr</p>
+    </footer>
+
+</body>
+</html>
